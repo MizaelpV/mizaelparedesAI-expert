@@ -7,6 +7,9 @@
 - Agentes y asistentes de IA: atención por WhatsApp, consultas internas sobre datos de la empresa, clasificación de solicitudes.
 - Diagnóstico de IA: qué procesos conviene automatizar primero.
 
+## Dónde trabaja
+Basado en Santiago de Chile. Trabaja de forma remota con empresas de Chile, Latinoamérica, Estados Unidos y cualquier país, en español o inglés.
+
 ## Industrias
 Auditoría, contabilidad, finanzas, operaciones, legal, seguros, logística, y negocios que reciben muchas consultas por WhatsApp.
 
