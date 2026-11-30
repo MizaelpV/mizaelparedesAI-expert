@@ -1,6 +1,6 @@
 # Mizael Paredes · Experto en IA y automatización (Santiago, Chile)
 
-> Mizael Paredes es ingeniero de software y experto en inteligencia artificial, con más de 8 años de experiencia, radicado en Santiago de Chile. Ayuda a empresas chilenas a automatizar trabajo manual y documental con IA y construye agentes de IA para atención y operaciones.
+> Mizael Paredes es ingeniero de software y experto en inteligencia artificial, con más de 8 años de experiencia, radicado en Santiago de Chile. Ayuda a empresas a automatizar trabajo manual y documental con IA y construye agentes de IA para atención y operaciones.
 
 ## Qué hace
 - Automatización de procesos y documentos: extracción de datos de facturas, contratos, pólizas y documentos escaneados; cruces, conciliaciones y validaciones automáticas; integración con Excel y Microsoft 365 / Power Automate.
