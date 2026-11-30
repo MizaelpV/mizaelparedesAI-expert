@@ -22,3 +22,6 @@ Diagnóstico corto, una solución pequeña que funciona rápido y luego escalar.
 - WhatsApp: https://wa.me/56940640597
 - LinkedIn: https://www.linkedin.com/in/mizael-paredes-vielma
 - Web: https://mizaelpv.github.io/mizaelparedesAI-expert/
+
+## English
+English version: https://mizaelpv.github.io/mizaelparedesAI-expert/en/
